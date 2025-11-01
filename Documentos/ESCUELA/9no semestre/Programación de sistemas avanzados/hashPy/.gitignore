@@ -1,0 +1,18 @@
+Ignorar la base de datos de SQLite
+
+instance/users.db
+*.db
+*.sqlite
+*.sqlite3
+
+Ignorar dependencias y archivos de Python
+
+pycache/
+.venv/
+venv/
+env/
+*.pyc
+
+Ignorar archivos del sistema
+
+.DS_Store
